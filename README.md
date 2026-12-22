@@ -1,3 +1,5 @@
+<img src="./banner.jpg" alt="Juan Esteban Córdoba Manzo, Desarrollador de Software Junior" width="100%">
+
 # Juan Esteban Córdoba Manzo
 
 **Desarrollador de Software Junior** · Colombia
